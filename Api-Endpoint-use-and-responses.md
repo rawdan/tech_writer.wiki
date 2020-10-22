@@ -14,8 +14,30 @@ For simplicity reasons, we assume that the user has the relevant access keys and
 
 ## As an existing application with exposed Api endpoints we shall use the [pokemon api](https://pokeapi.co/)
 
-First Request will be to retrieve an index of all resources i.e pokemons. For this we need to GET https://pokeapi.co/api/v2/pokemon
-See attached [image](https://imgur.com/a/O3uHtYA)
+Note that pokeapi is a consumption-only API — only the HTTP GET method is available on resources.
+
+No authentication is required to access this API, and all resources are fully open and available.
+
+First Request will be to retrieve an index of all resources i.e pokemons. For this we need to: 
+
+`GET https://pokeapi.co/api/v2/pokemon`
+
+See linked [index](https://imgur.com/a/O3uHtYA)
+
+
+If we wanted to retrieve just 1 resource, instead of a collection, we would keep the action verb and simply 
+change the Api endpoint as such:
+
+`GET https://pokeapi.co/api/v2/pokemon/pikachu`
+
+See linked [show](https://imgur.com/a/4IHfSD4)
+
+Retrieval or consumption api endpoints refer to any and all Api endpoints that require no further information or data 
+from the requester other than:
+* correct api endpoint
+* correct action verb ( i.e. GET ) 
+* authentication (if applicable) sent via headers
+
 
 
 
