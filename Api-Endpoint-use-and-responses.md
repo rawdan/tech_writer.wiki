@@ -1,9 +1,10 @@
 ## Example use of exposed API endpoints and subsequent response
 
-**The following document will include examples of 3 API endpoints exposed for third party use and examples of their response structure. It will also include recommendations of test use and necessary steps for a desired outcome.**
+**The following document will include examples of 2 API endpoints exposed for third party use and examples of their response structure. It will also include recommendations of test use and necessary steps for a desired outcome and an explanation for 2 more Api requests.**
 
-API - Application Process Interface: A set of rules and guides for how to communicate (interface) with a system, in our case via internet connectivity.
-Endpoint - in our case an URL where we request a response.
+**API** - _Application Process Interface: A set of rules and guides for how to communicate (interface) with a system, in our case via internet connectivity._
+
+**Endpoint** - _in our case an URL where we request a response._
 
 For simplicity reasons, we assume that the user has the relevant access keys and permissions to interface with the endpoints. As such we will focus on sample request and subsequent response. 
 
@@ -47,6 +48,8 @@ For that we will need:
 * authentication sent via headers with the request 
 
 A successful request will result in a **200 success** response accompanied by a response body containing the newly created or updated record, depending on request type.   
+
+`Note: It is easier to exemplify existing Api endpoints using postman (as seen in the first 2 examples) than explaining the theory behind them (as seen with the last 2 examples).`
 
 
 
