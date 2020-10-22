@@ -6,6 +6,14 @@
 
 **Endpoint** - _in our case an URL where we request a response._
 
+**Index** - _A collection of multiple results pertaining to one common query i.e all users/pokemons_
+
+**Show** - _A singular result extracted from a collection via one discernible identifier i.e a unique id (usually numeric) or name_
+
+**Response Status** - _A parsable standardized response code which correlates to the success of the request i.e 200 success or 504 Gateway Timeout_
+
+**Response body** - _The actual response message, either an error (in case of failure) or a oftentimes a JSON_
+
 For simplicity reasons, we assume that the user has the relevant access keys and permissions to interface with the endpoints. As such we will focus on sample request and subsequent response. 
 
 ### Things that we need:
@@ -47,7 +55,11 @@ For that we will need:
 * the correct action VERB as defined in the targeted application (i.e. POST -> create or PATCH -> update)
 * authentication sent via headers with the request 
 
-A successful request will result in a **200 success** response accompanied by a response body containing the newly created or updated record, depending on request type.   
+A successful request will result in a **200 success** response accompanied by a response body containing the newly created or updated record, depending on request type. 
+
+
+Usual response bodies for REST Apis' are sent as [JSON](https://en.wikipedia.org/wiki/JSON)
+  
 
 `Note: It is easier to exemplify existing Api endpoints using postman (as seen in the first 2 examples) than explaining the theory behind them (as seen with the last 2 examples).`
 
