@@ -46,7 +46,7 @@ For that we will need:
 * the correct action VERB as defined in the targeted application (i.e. POST -> create or PATCH -> update)
 * authentication sent via headers with the request 
 
-A successful request will result in a 200 success response accompanied by a response body containing the new record created or updated, depending on request type.   
+A successful request will result in a **200 success** response accompanied by a response body containing the newly created or updated record, depending on request type.   
 
 
 
