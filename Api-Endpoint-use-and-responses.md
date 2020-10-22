@@ -36,7 +36,17 @@ Retrieval or consumption api endpoints refer to any and all Api endpoints that r
 from the requester other than:
 * correct api endpoint
 * correct action verb ( i.e. GET ) 
-* authentication (if applicable) sent via headers
+* authentication (if applicable) sent via headers with the request 
+
+
+But what if we want to make changes via an Api call? 
+
+For that we will need: 
+* a corresponding Api endpoint which allows said action (i.e to create a resource, say a new User)
+* the correct action VERB as defined in the targeted application (i.e. POST -> create or PATCH -> update)
+* authentication sent via headers with the request 
+
+A successful request will result in a 200 success response accompanied by a response body containing the new record created or updated, depending on request type.   
 
 
 
