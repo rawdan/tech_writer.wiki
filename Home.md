@@ -20,6 +20,7 @@ Assuming all the necessary qualifications exist, a technical writer must cover:
 * **A short introduction**
 * **Styling that improves readability**
 * **Consistent structure**
+* **Intended audience & purpose**
 * **Any and all additional elements that can improve the informative qualities of the document**
 * **User feedback**
 
@@ -51,6 +52,13 @@ This often includes the use of markdown, or similar styling tools. The use of he
 ### Consistent structure
 If a user reads two pages and notices a repeating style and structure, he expect the third page to be the same. It's just human nature.
 Badly written documents that are consistent in structure and styling are better than great documentation that is inconsistent and different every time.
+
+### Intended audience & purpose
+Is the document for a one time use i.e. a series A round? 
+Does it address technicians or non tech people?
+Is it public, company wide or restricted?
+Should it contain sensitive data or proprietary concepts? 
+Depending on the intended audience and purpose of the documentation at hand, it can be written in one way or another. This needs to be discussed with the requester beforehand.    
 
 ### Any and all additional elements that can improve the informative qualities of the document. 
 
