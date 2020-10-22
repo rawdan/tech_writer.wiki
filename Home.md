@@ -7,3 +7,53 @@ In layman's terms, a technical writer is the author of a condensed information p
 
 ## Necessary steps for a successful project
 
+Technical writers must first familiarize themselves with the subject matter. Although proficiency in the handled topic isn't required per say some level of knowledge and expertise is beneficial otherwise they will not understand the particularities of the subject nor be able to 
+extract information correctly from the creators. At least a modicum of domain knowledge is necessary for a successful job, as such
+some research is advised. 
+
+Assuming all the necessary qualifications exist, a technical writer must cover:
+
+* A domain specific glossary of terms
+* A document specific glossary of terms used
+* Descriptive titles
+* An index containing document structure
+* A short introduction
+* Styling that improves readability
+* Any and all additional elements that can improve the informative qualities of the document
+
+### A domain specific glossary of terms
+This is one of the most important tasks any documentation writer can achieve. Understanding the terms used in a domain is as important as 
+understanding the language in which a conversation is held. This also includes tech jargon. It is imperative to assume that an average 
+employee who accesses the documentation either does not know the applicable terminology, or has an incorrect definition in mind. Also, the bigger the company, the more embarrassed employees are about admitting they do not know certain terms, phrases or domain knowledge. 
+It also serves as a good starting point when onboarding new employees.
+Examples of terms for a mobile payment application might include MFT (mobile funds transfer), EFT (electronic funds transfer), but more general IT terms such as backend, frontend, API, app etc might serve useful to less technical teammates as well.
+
+### A document specific glossary of terms used
+Any and all abbreviations and acronyms used in the document that are not defined in the general glossary of terms must be defined in the accompanying document glossary of terms. 
+
+### Descriptive titles
+The reader must be able to discern through the title only if the document at hand is what he is searching for or not. Brevity is preferred, but in case that is difficult to achieve - for whatever reason - make it as long and as descriptive as necessary.
+
+### An index containing document structure 
+A short one page document needs only a title, a glossary of terms used (if applicable) and the content body. As time passes and documentation grows in volume, an indexing mechanism becomes indispensable. 
+In case of wiki documentation, nesting is a very clear cut and effective technique. Place the general document at the fore-front and nest more specific documentation underneath it. A structure consisting of alpha-numerical tags also serves well, the same as a book being split into chapters and subchapters. 
+It also helps the reader traverse through the entire documentation faster and offers them a "top down" view of the structure.
+This can also include internal links which help the reader associate different documents.  
+
+### A short introduction
+This exists for the sole purpose of delivering intent, scope or purpose. The unfamiliar reader can scan the introduction and decide if the information contained in the document is applicable to his or her needs or not. 
+
+### Styling that improves readability
+This often includes the use of markdown, or similar styling tools. The use of headers, lists, code inlays, text formatting, basically any and all available formatting and styling processes that helps the author transmit intent and facilitates the ease of use of the documentation.   
+
+### Any and all additional elements that can improve the informative qualities of the document. 
+
+"A picture is worth a thousand words" also holds true in information technology. Sometimes a PS (print screen) can do more for the reader than a wall of explicit text can ever achieve. 
+The same can be said about the use of diagrams, flow charts and all other visual aids.
+Other elements of great use can include code snippets, response samples - preferably with real data - notes & attention boxes etc. 
+    
+  
+
+
+
+  
