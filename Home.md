@@ -13,13 +13,15 @@ some research is advised.
 
 Assuming all the necessary qualifications exist, a technical writer must cover:
 
-* A domain specific glossary of terms
-* A document specific glossary of terms used
-* Descriptive titles
-* An index containing document structure
-* A short introduction
-* Styling that improves readability
-* Any and all additional elements that can improve the informative qualities of the document
+* **A domain specific glossary of terms**
+* **A document specific glossary of terms used**
+* **Descriptive titles**
+* **An index containing document structure**
+* **A short introduction**
+* **Styling that improves readability**
+* **Consistent structure**
+* **Any and all additional elements that can improve the informative qualities of the document**
+* **User feedback**
 
 ### A domain specific glossary of terms
 This is one of the most important tasks any documentation writer can achieve. Understanding the terms used in a domain is as important as 
@@ -46,11 +48,20 @@ This exists for the sole purpose of delivering intent, scope or purpose. The unf
 ### Styling that improves readability
 This often includes the use of markdown, or similar styling tools. The use of headers, lists, code inlays, text formatting, basically any and all available formatting and styling processes that helps the author transmit intent and facilitates the ease of use of the documentation.   
 
+### Consistent structure
+If a user reads two pages and notices a repeating style and structure, he expect the third page to be the same. It's just human nature.
+Badly written documents that are consistent in structure and styling are better than great documentation that is inconsistent and different every time.
+
 ### Any and all additional elements that can improve the informative qualities of the document. 
 
 "A picture is worth a thousand words" also holds true in information technology. Sometimes a PS (print screen) can do more for the reader than a wall of explicit text can ever achieve. 
 The same can be said about the use of diagrams, flow charts and all other visual aids.
 Other elements of great use can include code snippets, response samples - preferably with real data - notes & attention boxes etc. 
+
+### User feedback
+
+Documentation is never static since the subject it covers is never static. As the application grows and changes so does the applicable documentation. But even in the case of static subjects, the first iteration is never final. The feedback given by the intended audience is the most important step. The prettiest text in the world would be worthless if it does not help the reader in a simple and straight-forward fashion. 
+A good technical writer knows to draw out feedback for his work. He makes sure that value is given both to the technical people reading his work but also to the non technical people. He adjusts and makes appropriate changes as time passes and isn't afraid to experiment and test out theories and new ideas.  
     
   
 
